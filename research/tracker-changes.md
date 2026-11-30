@@ -170,3 +170,6 @@
 - REMOVED: Atlassian: MBA Intern (Summer 2027)
 - REMOVED: Dell Technologies: MBA Internship - Product Management / Product Marketing (Summer 2027)
 - NEEDS REVIEW (new companies added with default type/stage/brand): Formlabs, Duetti, Tapestry, Honeywell, Rubrik
+
+## 2026-11-30: 168 postings
+- NEEDS REVIEW (new companies added with default type/stage/brand): Formlabs, Duetti, Tapestry, Honeywell, Rubrik
