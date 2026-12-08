@@ -173,3 +173,6 @@
 
 ## 2026-11-30: 168 postings
 - NEEDS REVIEW (new companies added with default type/stage/brand): Formlabs, Duetti, Tapestry, Honeywell, Rubrik
+
+## 2026-12-08: 168 postings
+- NEEDS REVIEW (new companies added with default type/stage/brand): Formlabs, Duetti, Tapestry, Honeywell, Rubrik
